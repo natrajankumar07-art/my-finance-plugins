@@ -1,0 +1,13 @@
+{
+  "name": "my-finance-plugins",
+  "owner": {
+    "name": "Natrajan Kumar"
+  },
+  "plugins": [
+    {
+      "name": "integrated-3statement-dcf",
+      "source": "./integrated-3statement-dcf",
+      "description": "Integrated 5-year 3-statement model with Base/Best/Worst scenarios and DCF/WACC/Valuation layer. CFA Practical Skills methodology."
+    }
+  ]
+}

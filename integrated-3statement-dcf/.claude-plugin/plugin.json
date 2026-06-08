@@ -2,8 +2,7 @@
   "name": "integrated-3statement-dcf",
   "version": "0.1.0",
   "description": "Build an integrated 5-year 3-statement financial model with three-scenario architecture and a DCF/WACC/Valuation layer. Based on the CFA Practical Skills Module methodology.",
-  "author": "Natrajan Kumar",
-  "skills": [
-    "skills/integrated-3statement-dcf"
-  ]
+  "author": {
+    "name": "Natrajan Kumar"
+  }
 }
